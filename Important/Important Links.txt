@@ -1,0 +1,1 @@
+App Publish Guide: https://reactnative.dev/docs/signed-apk-android
